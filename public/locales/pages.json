@@ -1,0 +1,29 @@
+{
+  "pages": {
+    "en": {
+      "Abgelehnte Buchungen": "Rejected bookings",
+      "Abgesagte und abgelehnte Termine geben den Slot wieder frei — {0} aktiv.": "Canceled and rejected appointments free up the slot again — {0} active.",
+      "Alle Lehrkräfte": "All teachers",
+      "Alle Probestunden mit Vertrag oder noch offen.": "All trial lessons have a contract or are still open.",
+      "Als Nächstes kommt {0} zu {1} ({2}).": "Next up: {0} at {1} ({2}).",
+      "Als stattgefunden markiert": "Marked as took place",
+      "Bisher wurde keine Buchung abgelehnt.": "No booking has been rejected so far.",
+      "Buchungen": "Bookings",
+      "Diese Woche": "This week",
+      "Hat stattgefunden": "Took place",
+      "Kein Grund angegeben": "No reason given",
+      "Keine offenen Probestunden — alles erledigt.": "No open trial lessons — all done.",
+      "Ohne Lehrkraft": "No teacher",
+      "Ohne Vertrag": "No contract",
+      "Probestunde absagen": "Cancel trial lesson",
+      "Probestunde nachtragen": "Log trial lesson",
+      "Stattgefunden, kein Vertrag": "Took place, no contract",
+      "Vertrag abgeschlossen": "Contract signed",
+      "Vertrag vermerkt": "Contract recorded",
+      "Vertragsquote": "Contract rate",
+      "{0} hatten eine Probestunde — noch ohne Vertrag.": "{0} had a trial lesson — no contract yet.",
+      "— Probestunde ist vorbei, aber noch nicht als stattgefunden markiert (zuerst: {0}, {1}).": "— Trial lesson is over but not yet marked as took place (first: {0}, {1})."
+    }
+  },
+  "v": 1
+}
